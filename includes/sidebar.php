@@ -3,6 +3,9 @@
     <div class="brand">
         <div class="brand-icon">&#128218;</div>
         <div><strong>Library</strong><span>Management</span></div>
+        <button type="button" class="theme-toggle" id="themeToggle" aria-label="Switch to dark mode" aria-pressed="false">
+            <span class="theme-toggle-icon" aria-hidden="true">☀</span>
+        </button>
     </div>
     <nav>
         <a class="<?php echo str_contains($_SERVER['SCRIPT_NAME'], '/dashboard') || $current === 'index.php' ? 'active' : ''; ?>" href="/dashboard.php"><span>&#9638;</span> Dashboard</a>
